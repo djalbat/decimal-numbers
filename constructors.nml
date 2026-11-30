@@ -1,13 +1,13 @@
 Variable n:<>
 
 Given
-  @isTermNaturalNumber(n)
+  @isTermDecimalNaturalNumber(n)
 
-  Constructor n:ℕ₁₀
+  Constructor n:ℕ
 
 Variable z:<>
 
 Given
-  @isTermInteger(z)
+  @isTermDecimalInteger(z)
 
-  Constructor z:ℤ₁₀
+  Constructor z:ℤ

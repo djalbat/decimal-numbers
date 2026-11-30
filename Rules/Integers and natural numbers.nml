@@ -1,0 +1,13 @@
+Variable x
+
+Rule (DecimalInteger)
+  Premise
+    @isTermDecimalInteger(x)
+  Conclusion
+    x is a 𝘥𝘦𝘤𝘪𝘮𝘢𝘭 𝘪𝘯𝘵𝘦𝘨𝘦𝘳
+
+Rule (DecimalNaturalNumber)
+  Premise
+    @isTermDecimalNaturalNumber(x)
+  Conclusion
+    x is a 𝘥𝘦𝘤𝘪𝘮𝘢𝘭 𝘯𝘢𝘵𝘶𝘳𝘢𝘭 𝘯𝘶𝘮𝘣𝘦𝘳

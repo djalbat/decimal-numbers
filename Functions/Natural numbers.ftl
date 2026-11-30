@@ -1,27 +1,27 @@
-export Boolean isTermNaturalNumber(Node termNode) {
+export Boolean isTermDecimalNaturalNumber(Node termNode) {
   Boolean termInteger = tryInteger(termNode);
 
-  Boolean termNaturalNumber =
+  Boolean termDecimalNaturalNumber =
 
     if (termInteger) {
       { List<Node> childNodes } = termNode;
 
       Integer childNodesLength = lengthOf(childNodes);
 
-      Boolean termNaturalNumber = (childNodesLength == 1);
+      Boolean termDecimalNaturalNumber = (childNodesLength == 1);
 
-      return termNaturalNumber;
+      return termDecimalNaturalNumber;
     }
     else
       false
 
   ;
 
-  return termNaturalNumber;
+  return termDecimalNaturalNumber;
 }
 
-export Boolean isTermInteger(Node termNode) {
-  Boolean termInteger = tryInteger(termNode);
+export Boolean isTermDecimalInteger(Node termNode) {
+  Boolean termDecimalInteger = tryInteger(termNode);
 
-  return termInteger;
+  return termDecimalInteger;
 }

@@ -1,0 +1,9 @@
+Lemma
+  -2 is a 𝘥𝘦𝘤𝘪𝘮𝘢𝘭 𝘪𝘯𝘵𝘦𝘨𝘦𝘳
+  Proof
+    -2 is a 𝘥𝘦𝘤𝘪𝘮𝘢𝘭 𝘪𝘯𝘵𝘦𝘨𝘦𝘳 by DecimalInteger
+
+Lemma
+  2 is a 𝘥𝘦𝘤𝘪𝘮𝘢𝘭 𝘯𝘢𝘵𝘶𝘳𝘢𝘭 𝘯𝘶𝘮𝘣𝘦𝘳
+  Proof
+    2 is a 𝘥𝘦𝘤𝘪𝘮𝘢𝘭 𝘯𝘢𝘵𝘶𝘳𝘢𝘭 𝘯𝘶𝘮𝘣𝘦𝘳 by DecimalNaturalNumber
